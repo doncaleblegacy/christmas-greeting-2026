@@ -1,17 +1,15 @@
 # Don Caleb Legacy — Christmas Greeting 2026
 
-Upload all files in this folder to the root of the existing `christmas-greeting-2026` GitHub repository.
+Upload these files directly to the ROOT of the existing GitHub repository `christmas-greeting-2026`:
 
-Files:
 - `index.html`
 - `styles.css`
 - `script.js`
 - `logo.png`
 - `og-image.png`
+- `README.md`
 
-GitHub Pages:
-- Branch: `main`
-- Folder: `/(root)`
-- URL: https://doncaleblegacy.github.io/christmas-greeting-2026/
+The page references only `styles.css` and `script.js` (with a cache-busting query string).
+Do not upload `styles-fix.css` or `script-fix.js`; those duplicate variants are intentionally excluded.
 
-This package preserves the supplied Christmas greeting, constrains the official logo to a responsive header size, adds a styled live countdown to December 25, 2026 at 12:00 AM Philippine time, and retains the share/copy actions and social metadata.
+GitHub Pages source: `main` branch, `/(root)`.
