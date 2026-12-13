@@ -101,3 +101,12 @@ if (musicButton && christmasMusic) {
     }
   });
 }
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden && christmasMusic) {
+    christmasMusic.pause();
+    musicButton.textContent = "♪";
+    musicButton.classList.remove("playing");
+    musicButton.setAttribute("aria-pressed", "false");
+  }
+});
+}
