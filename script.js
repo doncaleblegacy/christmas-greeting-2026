@@ -69,5 +69,36 @@ if (shareButton) {
     } else {
       await copyLink();
     }
+    
+// Floating Christmas Music Controls
+const musicButton = document.getElementById("musicButton");
+const christmasMusic = document.getElementById("christmasMusic");
+
+if (musicButton && christmasMusic) {
+  musicButton.addEventListener("click", async () => {
+    if (christmasMusic.paused) {
+      try {
+        await christmasMusic.play();
+        musicButton.textContent = "♫";
+        musicButton.classList.add("playing");
+        musicButton.setAttribute("aria-label", "Pause Christmas music");
+        musicButton.setAttribute("aria-pressed", "true");
+      } catch (error) {
+        musicButton.textContent = "♪";
+        musicButton.classList.remove("playing");
+        musicButton.setAttribute("aria-label", "Play Christmas music");
+        musicButton.setAttribute("aria-pressed", "false");
+        alert("Music could not be played. Please check the audio file.");
+      }
+    } else {
+      christmasMusic.pause();
+      musicButton.textContent = "♪";
+      musicButton.classList.remove("playing");
+      musicButton.setAttribute("aria-label", "Play Christmas music");
+      musicButton.setAttribute("aria-pressed", "false");
+    }
+  });
+}
+    
   });
 }
