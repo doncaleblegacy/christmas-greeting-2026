@@ -27,7 +27,7 @@
   <main class="page-shell">
     <header class="topbar">
       <a class="brand" href="https://doncaleblegacy.github.io/don-caleb-legacy-website/?v=2" aria-label="Don Caleb Legacy home">
-        <img src="logo.png" alt="Don Caleb Legacy Logo" class="brand-logo" style="width:56px;height:56px;max-width:56px;max-height:56px;object-fit:contain;display:block;flex:0 0 56px;">
+        <img src="logo.png" alt="Don Caleb Legacy Logo" class="brand-logo">
         <span>DON CALEB LEGACY</span>
       </a>
       <span class="season-label">CHRISTMAS 2026</span>
@@ -53,33 +53,18 @@
       <p class="signature">Warm wishes,</p>
       <p class="signature-brand">DON CALEB LEGACY</p>
       <p class="tagline">Preserving Memories. Honoring Lives. Creating Legacies.</p>
-<!-- CHRISTMAS COUNTDOWN -->
-<div class="countdown-section">
-  <p class="countdown-label">COUNTDOWN TO CHRISTMAS</p>
 
-  <div class="countdown-container">
-    <div class="countdown-box">
-      <span id="days">00</span>
-      <small>DAYS</small>
-    </div>
-    <div class="countdown-box">
-      <span id="hours">00</span>
-      <small>HOURS</small>
-    </div>
-    <div class="countdown-box">
-      <span id="minutes">00</span>
-      <small>MINUTES</small>
-    </div>
-    <div class="countdown-box">
-      <span id="seconds">00</span>
-      <small>SECONDS</small>
-    </div>
-  </div>
+      <section class="countdown-section" aria-label="Countdown to Christmas">
+        <p class="countdown-label">COUNTDOWN TO CHRISTMAS</p>
+        <div class="countdown-container" role="timer" aria-live="off">
+          <div class="countdown-box"><span id="days">00</span><small>DAYS</small></div>
+          <div class="countdown-box"><span id="hours">00</span><small>HOURS</small></div>
+          <div class="countdown-box"><span id="minutes">00</span><small>MINUTES</small></div>
+          <div class="countdown-box"><span id="seconds">00</span><small>SECONDS</small></div>
+        </div>
+        <p id="countdown-message">The magic of Christmas is getting closer.</p>
+      </section>
 
-  <p id="countdown-message">
-    The magic of Christmas is getting closer.
-  </p>
-</div>
       <div class="actions">
         <button class="share-button" id="shareButton" type="button">
           <span aria-hidden="true">↗</span> SHARE THE JOY
