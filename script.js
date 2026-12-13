@@ -109,4 +109,3 @@ document.addEventListener("visibilitychange", () => {
     musicButton.setAttribute("aria-pressed", "false");
   }
 });
-}
