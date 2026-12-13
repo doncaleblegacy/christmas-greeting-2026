@@ -70,6 +70,8 @@ if (shareButton) {
       await copyLink();
     }
     
+  });
+}
 // Floating Christmas Music Controls
 const musicButton = document.getElementById("musicButton");
 const christmasMusic = document.getElementById("christmasMusic");
@@ -97,8 +99,5 @@ if (musicButton && christmasMusic) {
       musicButton.setAttribute("aria-label", "Play Christmas music");
       musicButton.setAttribute("aria-pressed", "false");
     }
-  });
-}
-    
   });
 }
