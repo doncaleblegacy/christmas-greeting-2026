@@ -96,3 +96,56 @@ button { font:inherit; cursor:pointer; }
     height: 52px;
   }
 }
+
+
+/* Mobile layout safeguard: keep the company logo inside the header. */
+html, body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+.page-shell {
+  width: min(100% - 26px, 960px);
+  max-width: 960px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.topbar {
+  width: 100%;
+  min-width: 0;
+}
+.brand {
+  min-width: 0;
+  max-width: calc(100% - 115px);
+  overflow: hidden;
+}
+.brand-logo {
+  width: 56px !important;
+  height: 56px !important;
+  max-width: 56px !important;
+  max-height: 56px !important;
+  min-width: 56px;
+  min-height: 56px;
+  object-fit: contain !important;
+  flex: 0 0 56px !important;
+}
+.brand span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 560px) {
+  .page-shell { width: calc(100% - 26px); }
+  .brand-logo {
+    width: 48px !important;
+    height: 48px !important;
+    max-width: 48px !important;
+    max-height: 48px !important;
+    min-width: 48px;
+    min-height: 48px;
+    flex-basis: 48px !important;
+  }
+  .brand { gap: 8px; }
+}
