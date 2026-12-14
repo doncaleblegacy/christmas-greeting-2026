@@ -56,20 +56,33 @@ if (copyButton) copyButton.addEventListener("click", copyLink);
 
 if (shareButton) {
   shareButton.addEventListener("click", async () => {
-    const shareData = { title: shareTitle, text: shareText, url: window.location.href };
+    const shareData = {
+      title: shareTitle,
+      text: shareText,
+      url: window.location.href
+    };
+
     if (navigator.share) {
       try {
         await navigator.share(shareData);
-        if (shareStatus) shareStatus.textContent = "Thank you for sharing the Christmas joy!";
-      } catch (error) {
-        if (error && error.name !== "AbortError" && shareStatus) {
-          shareStatus.textContent = "Sharing is unavailable here. You can copy the link instead.";
+
+        if (shareStatus) {
+          shareStatus.textContent =
+            "Thank you for sharing the Christmas joy!";
         }
+        return;
+
+      } catch (error) {
+        if (error.name === "AbortError") return;
       }
-    } else {
-      await copyLink();
     }
-    
+
+    await copyLink();
+
+    if (shareStatus) {
+      shareStatus.textContent =
+        "Greeting link copied! Paste it into Messenger, Facebook, or share it with your friends and family!";
+    }
   });
 }
 // Floating Christmas Music Controls
